@@ -67,12 +67,12 @@ Several features in PowerME work by sending data to Google's Gemini API in the c
 - **Translation.** This is part of workout parsing. If the text you entered is not in English, the full text is first sent to be translated. You do not choose this separately; it happens whenever you parse non-English text.
 - **Workout photo scanning.** The photograph you take of a workout is sent as an image (see 2.6).
 - **Routine scoring.** When you ask the app to score routines, it sends your age, gender, self-reported average sleep hours, experience level and training days per week; your goals and free-text training note; the full structure of the routines being scored; your recent adherence percentages; and the reasoning text and severity score that the injury classification feature (below) produced about your injuries. The app asks for your consent once before the first use of this feature.
+- **Post-workout insight.** After an interval or metcon-style block (for example AMRAP, EMOM or Tabata), the workout type, duration, per-round times, your RPE ratings, the names of exercises from earlier blocks and a pacing score are sent. No Health Connect data is included (see 2.7).
 
 **Features that run automatically, without a button press:**
 
 - **Injury classification.** When you save an injury, its free-text description, the joints affected and the severity are sent, together with the names of candidate exercises, so that the app can mark exercises as safe or to be avoided. **This happens at every severity, including mild.** It runs in the background after you save.
 - **Performance report.** After a workout, your goals and, for each exercise, planned and actual reps, planned and actual weight, RPE, time under tension and a computed verdict are sent so that the report can be written in plain language.
-- **Post-workout insight.** After an interval or metcon-style block (for example AMRAP, EMOM or Tabata), the workout type, duration, per-round times, your RPE ratings, the names of exercises from earlier blocks and a pacing score are sent. No Health Connect data is included (see 2.7).
 
 **What we keep.** We do not keep a log of the text, photographs or other content sent to Gemini. Two sets of results are saved, because the app needs them again later:
 
