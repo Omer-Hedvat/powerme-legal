@@ -7,9 +7,9 @@ permalink: /privacy
 # PowerME — Privacy Policy
 
 **Effective date:** 2026-04-27  
-**Last updated:** 2026-11-11
+**Last updated:** 2026-11-30
 
-This revision adds to section 2.1 that account emails (address verification and password reset) are sent through Resend, adds Resend to sections 3, 4 and 6, and changes our contact address to support@powermeapp.com.
+This revision moves the Performance report and the Post-workout insight to the list of features that run only when you start them, by tapping a button or opening a screen.
 
 ---
 
@@ -68,11 +68,11 @@ Several features in PowerME work by sending data to Google's Gemini API in the c
 - **Workout photo scanning.** The photograph you take of a workout is sent as an image (see 2.6).
 - **Routine scoring.** When you ask the app to score routines, it sends your age, gender, self-reported average sleep hours, experience level and training days per week; your goals and free-text training note; the full structure of the routines being scored; your recent adherence percentages; and the reasoning text and severity score that the injury classification feature (below) produced about your injuries. The app asks for your consent once before the first use of this feature.
 - **Post-workout insight.** After an interval or metcon-style block (for example AMRAP, EMOM or Tabata), the workout type, duration, per-round times, your RPE ratings, the names of exercises from earlier blocks and a pacing score are sent. No Health Connect data is included (see 2.7).
+- **Performance report.** When you open the performance report after a workout, your goals and, for each exercise, planned and actual reps, planned and actual weight, RPE, time under tension and a computed verdict are sent so that the report can be written in plain language.
 
 **Features that run automatically, without a button press:**
 
 - **Injury classification.** When you save an injury, its free-text description, the joints affected and the severity are sent, together with the names of candidate exercises, so that the app can mark exercises as safe or to be avoided. **This happens at every severity, including mild.** It runs in the background after you save.
-- **Performance report.** After a workout, your goals and, for each exercise, planned and actual reps, planned and actual weight, RPE, time under tension and a computed verdict are sent so that the report can be written in plain language.
 
 **What we keep.** We do not keep a log of the text, photographs or other content sent to Gemini. Two sets of results are saved, because the app needs them again later:
 
