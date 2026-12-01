@@ -7,9 +7,9 @@ permalink: /privacy
 # PowerME — Privacy Policy
 
 **Effective date:** 2026-04-27  
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-01  
 
-This revision moves the Performance report and the Post-workout insight to the list of features that run only when you start them, by tapping a button or opening a screen.
+This revision corrects section 2.5: the performance report is not sent to Google's Gemini API, and this page no longer says it is. The recent-workout figures that routine scoring sends are now listed under Routine scoring.
 
 ---
 
@@ -66,9 +66,8 @@ Several features in PowerME work by sending data to Google's Gemini API in the c
 - **Workout parsing.** When you type or dictate a workout and ask the app to read it, the text you entered is sent. If you ask the app to generate a workout in conversation, the free-text training-focus note from your profile is sent as well.
 - **Translation.** This is part of workout parsing. If the text you entered is not in English, the full text is first sent to be translated. You do not choose this separately; it happens whenever you parse non-English text.
 - **Workout photo scanning.** The photograph you take of a workout is sent as an image (see 2.6).
-- **Routine scoring.** When you ask the app to score routines, it sends your age, gender, self-reported average sleep hours, experience level and training days per week; your goals and free-text training note; the full structure of the routines being scored; your recent adherence percentages; and the reasoning text and severity score that the injury classification feature (below) produced about your injuries. The app asks for your consent once before the first use of this feature.
+- **Routine scoring.** When you ask the app to score routines, it sends your age, gender, self-reported average sleep hours, experience level and training days per week; your goals and free-text training note; the full structure of the routines being scored and how often you do each one per week; a summary of your recent workouts, if you have any (how many recent sessions were counted, how many of them were deload sessions, and how closely you matched the planned weights and reps, as two average percentages); and the exercises flagged because of your injuries, with the reasoning text and severity score that the injury classification feature (below) produced for each. No per-exercise results from your workouts (reps, weights, RPE or time under tension) are sent. The app asks for your consent once before the first use of this feature.
 - **Post-workout insight.** After an interval or metcon-style block (for example AMRAP, EMOM or Tabata), the workout type, duration, per-round times, your RPE ratings, the names of exercises from earlier blocks and a pacing score are sent. No Health Connect data is included (see 2.7).
-- **Performance report.** When you open the performance report after a workout, your goals and, for each exercise, planned and actual reps, planned and actual weight, RPE, time under tension and a computed verdict are sent so that the report can be written in plain language.
 
 **Features that run automatically, without a button press:**
 
@@ -122,7 +121,7 @@ Deleting data in the Health Connect app does not remove values already synced to
 
 - To provide core app functionality (tracking workouts, displaying trends, syncing data across your devices).
 - To restore your data if you reinstall or switch devices.
-- To provide AI features (workout parsing and translation, photo scanning, injury classification, performance reports, post-workout insights and routine scoring), which send the data described in section 2.5 to Google's Gemini API.
+- To provide AI features (workout parsing and translation, photo scanning, injury classification, post-workout insights and routine scoring), which send the data described in section 2.5 to Google's Gemini API.
 - To diagnose crashes and fix bugs.
 - To understand aggregate usage patterns and improve the app.
 
@@ -159,7 +158,7 @@ Deletion is irreversible and immediate. Health Connect data is unaffected and mu
 | Firebase Firestore | Cloud data storage | [Google Privacy Policy](https://policies.google.com/privacy) |
 | Firebase Crashlytics | Crash reporting | [Google Privacy Policy](https://policies.google.com/privacy) |
 | Firebase Analytics | Usage analytics | [Google Privacy Policy](https://policies.google.com/privacy) |
-| Google Gemini API | AI features: workout parsing and translation, photo scanning, injury classification, performance reports, post-workout insights, routine scoring | [Google Privacy Policy](https://policies.google.com/privacy) |
+| Google Gemini API | AI features: workout parsing and translation, photo scanning, injury classification, post-workout insights, routine scoring | [Google Privacy Policy](https://policies.google.com/privacy) |
 | Resend | Sending account emails: address verification and password reset | [Resend Privacy Policy](https://resend.com/legal/privacy-policy) |
 | Android Health Connect | Health data platform | [Google Privacy Policy](https://policies.google.com/privacy) |
 
