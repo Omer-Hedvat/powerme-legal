@@ -141,7 +141,7 @@ We do not sell or rent your personal data. We share it with third parties only a
 
 ## 5. Account Deletion
 
-You can delete your account at any time from **Profile → Danger Zone → Delete Account**. Deletion:
+You can delete your account at any time from **Profile → Account → Delete account**. Deletion:
 1. Permanently deletes all data in your Firestore subtree: everything listed in section 2.2 (profile, workouts, routines, custom exercises, body measurement history, routine scores, and settings and preferences).
 2. Deletes your Firebase Auth user record.
 3. Wipes the local database on the current device.

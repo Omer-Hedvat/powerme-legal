@@ -73,7 +73,7 @@ All content, design, code, and trademarks in PowerME are owned by or licensed to
 
 ## 9. Account Termination
 
-You may delete your account at any time via **Profile → Danger Zone → Delete Account**. We reserve the right to suspend or terminate accounts that violate these Terms.
+You may delete your account at any time via **Profile → Account → Delete account**. We reserve the right to suspend or terminate accounts that violate these Terms.
 
 ---
 

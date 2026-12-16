@@ -16,8 +16,8 @@ You can delete your PowerME account and all associated data at any time, directl
 
 1. Open **PowerME** and sign in.
 2. Go to the **Profile** screen.
-3. Scroll to **Danger Zone**.
-4. Tap **Delete Account** and confirm.
+3. Scroll to the **Account** section.
+4. Tap **Delete account** and confirm.
 
 For your security, you may be asked to sign in again before the deletion is carried out.
 
